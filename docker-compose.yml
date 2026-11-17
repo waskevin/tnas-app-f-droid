@@ -1,9 +1,6 @@
 services:
   f-droid:
-    image: 
-sbx/droid
-:
-1.12.1
+    image: sbx/droid:1.12.1
     restart: unless-stopped
     environment:
       TZ: Asia/Shanghai
